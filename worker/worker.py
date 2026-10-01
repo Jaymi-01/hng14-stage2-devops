@@ -2,6 +2,8 @@ import redis
 import time
 import os
 
+import utils.transport
+import utils.session
 # Use environment variables for the connection
 r = redis.Redis(
     host=os.getenv("REDIS_HOST", "localhost"),
